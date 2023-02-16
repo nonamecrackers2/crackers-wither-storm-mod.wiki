@@ -12,11 +12,11 @@
 
 > You can cycle through the presets made and choose the one that works the best if you'd rather not mess with the settings yourself.
 
-* If you'd like to enable the boss music, you must enable “Play Boss Themes" in the client config
+* If you'd like to enable the boss music, you must enable “Play Boss Themes" in the client config.
 
-* If you're experiencing TPS lag in the higher Wither Storm phases, I'd recommend turning on "Squash Hitboxes" in the server config and reloading the world (do note that there may be drawbacks or issues when using this feature)
+* If you're experiencing TPS lag in the higher Wither Storm phases, we recommend turning on "Squash Hitboxes" in the server config and reloading the world (do note that there may be drawbacks or issues when using this feature).
 
-* The ear ringing effect from the formidibomb can be disabled in the client config
+* The ear ringing effect from the formidibomb can be disabled in the client config.
 
 
 **Extra Mods**
