@@ -4,7 +4,9 @@ Telltale: [https://telltale.com/](https://www.curseforge.com/linkout?remoteUrl=h
 
 Minecraft: Story Mode is unfortunately discontinued and cannot be downloaded, and in-game purchases will not work. Reference images were found mostly online.
 
-I DO NOT OWN any of the sounds/music used in this mod. ALL RIGHTS GO TO THEIR RESPECTFUL OWNERS Sound effects:
+I DO NOT OWN any of the sounds/music used in this mod. ALL RIGHTS GO TO THEIR RESPECTFUL OWNERS. 
+
+Sound effects:
 
 > Heart beat sound under Attribution 3.0 from [https://soundbible.com/2162-Human-Heartbeat.html](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fsoundbible.com%252f2162-Human-Heartbeat.html), made by Daniel Simion.
 
