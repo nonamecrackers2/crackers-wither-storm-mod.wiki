@@ -1,3 +1,7 @@
+_**You're not allowed to repost this mod on any other site than the ones we personally link to. We cannot guarantee downloads of the mod on other sites are safe!**_
+
+The Wither Storm concept isn't owned by us, however the term "Cracker's Wither Storm Mod" is. If you want to port our mod using this name you **MUST GET PERMISSION FROM US!**
+
 This mod is based off the Wither Storm from Minecraft: Story Mode. Textures and models were made by the CWSM team using reference images from the game. They are NOT exact models. The code for the mod is written by nonamecrackers2.
 
 Telltale: [https://telltale.com/](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252ftelltale.com%252f)
