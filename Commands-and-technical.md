@@ -26,6 +26,14 @@ _Important arguments:_
 
 * Entering the bowels: `/witherstormmod bowels @s @e[type=witherstormmod:wither_storm,limit=1]`
 
+**Block Clusters**
+
+The command `/witherstormmod cluster create` can be used to create block clusters. Here's an example:
+
+`/witherstormmod cluster create ~ ~-1 ~ 3 0 {RotationDelta:{x:1,y:1},ShakeTime:20,NoGravity:1} @e[type=witherstormmod:wither_storm,limit=1]`
+
+The first argument is the starting position for the cluster, and will be the point the cluster will be created from. The next argument can either be the radius, or another position that will create a cluster from the blocks between the start and end position, similiar to the /fill command. The next argument is entity NBT data for cluster (optional), which can contain data to make the block cluster shake and spin. The last argument is a Wither Storm (optional), which will make the specified Wither Storm suck up the created cluster.
+
 **Ultimate Targeting Types**
 
 Ultimate targeting types changes the way the Wither Storm will choose it's player to track and follow. This feature is designed for multiplayer, and the different targeting types don't do anything with only a single player playing. To change the targeting type, go to the server config and change it to one of these values:
