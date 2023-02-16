@@ -32,7 +32,7 @@ The command `/witherstormmod cluster create` can be used to create block cluster
 
 `/witherstormmod cluster create ~ ~-1 ~ 3 0 {RotationDelta:{x:1,y:1},ShakeTime:20,NoGravity:1} @e[type=witherstormmod:wither_storm,limit=1]`
 
-The first argument is the starting position for the cluster, and will be the point the cluster will be created from. The next argument can either be the radius, or another position that will create a cluster from the blocks between the start and end position, similiar to the /fill command. The next argument is entity NBT data for cluster (optional), which can contain data to make the block cluster shake and spin. The last argument is a Wither Storm (optional), which will make the specified Wither Storm suck up the created cluster.
+The first argument is the starting position for the cluster, and will be the point the cluster will be created from. The next argument can either be the radius, or another position that will create a cluster from the blocks between the start and end position, similiar to the /fill command. The next argument is the clusters time to exist, the higher the number the shorter the cluster will exist for. The next argument is entity NBT data for cluster (optional), which can contain data to make the block cluster shake and spin. The last argument is a Wither Storm (optional), which will make the specified Wither Storm suck up the created cluster.
 
 **Ultimate Targeting Types**
 
