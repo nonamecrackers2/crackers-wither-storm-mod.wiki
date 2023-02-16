@@ -24,7 +24,7 @@
 
 * **Lootr (ONLY 1.16.5):**
 
-> “Tick in Containers” needs to be disabled in the server config under the “Formidibomb” section for the chests to generate. A proper fix will be investigated in the future.
+> “Tick in Containers” needs to be disabled in the server config under the “Formidibomb” section for the chests to generate
 
 * **Dynamic Surroundings Resurrected & Immersive FX:**
 
