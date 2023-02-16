@@ -10,7 +10,7 @@ _Important arguments:_
 
 * Phase 5.5: `/summon witherstormmod:wither_storm ~ ~ ~ {Phase:5,ConsumedEntities:300000}`
 
-* Phase 7.5 (mass hole): `/summon witherstormmod:wither_storm ~ ~ ~ {Phase:7,ConsumedEntities:3000000`
+* Phase 7.5 (mass hole): `/summon witherstormmod:wither_storm ~ ~ ~ {Phase:7,ConsumedEntities:3000000}`
 
 **Phase changing:**
 
@@ -19,3 +19,5 @@ _Important arguments:_
 * Phase 5.5: Use `/witherstormmod phase set @e[type=witherstormmod:wither_storm,limit=1] 5` then `/witherstormmod consumedEntities set @e[type=witherstormmod:wither_storm,limit=1] 300000`
 
 * Phase 7.5 (mass hole): `/witherstormmod phase set @e[type=witherstormmod:wither_storm,limit=1] 7` then `/witherstormmod consumedEntities set @e[type=witherstormmod:wither_storm,limit=1] 3000000`
+
+* Force evolving: `/witherstormmod consumedEntities set @e[type=witherstormmod:wither_storm,limit=1] 9999999`
