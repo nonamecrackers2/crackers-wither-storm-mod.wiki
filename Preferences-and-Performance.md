@@ -2,7 +2,7 @@
 
 * We recommend setting your entity distance to 500% to be able to see the Wither Storm as far as possible.
 
-* If you're facing performance issues when looking at the Wither Storm, I'd recommend checking out the client config, located in Pause Menu > Options > Purple "W" button > Client (or Main Menu > Mods > Cracker's Wither Storm Mod > Config > Client)
+* If you're facing performance issues when looking at the Wither Storm, we recommend checking out the client config, located in Pause Menu > Options > Purple "W" button > Client (or Main Menu > Mods > Cracker's Wither Storm Mod > Config > Client)
 
 > You can turn on "Low Res Models" which will use models with less cubes that ultimately increase performance. The overall shape of the Wither Storm is consistent between the two types of models. 
 
