@@ -34,4 +34,8 @@
 
 > Massive TPS drops occur when using these mods with CWSM. Disable "Inject Custom AI Behavior" (NOTE: disables mobs running away from the WS) in the common config following a world reload, or paste "mixin.ai.nearby_entity_tracking=false" in the "radium.properties" or "canary.properties" file located in your "config" folder to fix this issue.  
 
+* **Danny’s Expansion (1.16.5)**
+
+Danny’s Expansion is incompatible and will crash in game.
+
 _**If you experience any other compatibility issues (besides the ones listed here), please make a bug report!**_
