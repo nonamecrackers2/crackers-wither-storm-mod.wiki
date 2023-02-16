@@ -10,7 +10,7 @@
 
 > Block clusters, when in vast quantities, also cause frames to crumble and their rendering can be disabled via "Block Cluster Rendering." 
 
-You can cycle through the presets made and choose the one that works the best if you'd rather not mess with the settings yourself.
+> You can cycle through the presets made and choose the one that works the best if you'd rather not mess with the settings yourself.
 
 * If you'd like to enable the boss music, you must enable “Play Boss Themes" in the client config
 
