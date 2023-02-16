@@ -23,7 +23,7 @@ The Wither Storm concept isn't owned by us, however the term "Cracker's Wither S
 
 This mod is based off the Wither Storm from Minecraft: Story Mode. Textures and models were made by the CWSM team using reference images from the game. They are NOT exact models. The code for the mod is written by nonamecrackers2.
 
-Telltale: [https://telltale.com/](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252ftelltale.com%252f)
+Telltale: https://telltale.com/
 
 Minecraft: Story Mode is unfortunately discontinued and cannot be downloaded, and in-game purchases will not work. Reference images were found mostly online.
 
@@ -31,13 +31,13 @@ I DO NOT OWN any of the sounds/music used in this mod. ALL RIGHTS GO TO THEIR RE
 
 **Sound effects:**
 
-> Heart beat sound under Attribution 3.0 from [https://soundbible.com/2162-Human-Heartbeat.html](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fsoundbible.com%252f2162-Human-Heartbeat.html), made by Daniel Simion.
+> Heart beat sound under Attribution 3.0 from https://soundbible.com/2162-Human-Heartbeat.html, made by Daniel Simion.
 
-> Shot gun sound under Attribution 3.0 from [https://soundbible.com/1919-Shotgun-Blast.html](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fsoundbible.com%252f1919-Shotgun-Blast.html), made by Jim Rogers.
+> Shot gun sound under Attribution 3.0 from https://soundbible.com/1919-Shotgun-Blast.html, made by Jim Rogers.
 
-> Sniper rifle sound under Public Domain from [https://soundbible.com/1788-Sniper-Rifle.html](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fsoundbible.com%252f1788-Sniper-Rifle.html), made by Kibblesbob
+> Sniper rifle sound under Public Domain from https://soundbible.com/1788-Sniper-Rifle.html, made by Kibblesbob
 
-Music was made by [Antimo & Welles](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252flinktr.ee%252fantimowelles):
+Music was made by [Antimo & Welles](https://linktr.ee/antimowelles):
 
 > Wither Storm Theme: https://www.youtube.com/watch?v=WvZ3hwwRSkY
 
