@@ -7,6 +7,7 @@ The Wither Storm will disappear with only its tractor beams rendering in chunks 
 The Wither Storm may disappear with only its tractor beams showing for a moment when transitioning from the distant renderer to the default Minecraft entity rendering system. The Wither Storm may disappear when looking at the top half of it. The Wither Storm, without Optifine, would not have this issue but Optifine changes stuff which causes this. You may experience a crash when using shaders when trying to render block clusters. Turning "Block Cluster Colouring" to OFF in the mods client config menu should fix this crash, or you can just disable block cluster rendering entirely. When testing some shaders I've notice the tractor beams aren't as prominent as they would be without them and may be almost entirely invisible. Just something to note when using shaders. The Wither Storm will unload in spawn chunks if "Smooth World" under "Performance" under "Video Settings" is enabled. Make sure to disable this feature!
 
 * **Vivecraft:**
+
 The distant rendered Wither Storm won't be oriented correctly when playing in VR 
  
 * **Distant Horizons:**
