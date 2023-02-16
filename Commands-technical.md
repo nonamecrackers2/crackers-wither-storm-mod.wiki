@@ -20,4 +20,4 @@ _Important arguments:_
 
 * Phase 7.5 (mass hole): `/witherstormmod phase set @e[type=witherstormmod:wither_storm,limit=1] 7` then `/witherstormmod consumedEntities set @e[type=witherstormmod:wither_storm,limit=1] 3000000`
 
-* Force evolving: `/witherstormmod consumedEntities set @e[type=witherstormmod:wither_storm,limit=1] 9999999`
+* Force evolve: `/witherstormmod consumedEntities set @e[type=witherstormmod:wither_storm,limit=1] 999999999`
