@@ -49,3 +49,17 @@ Ultimate targeting types changes the way the Wither Storm will choose it's playe
 Along with this, you can give a player or yourself the amulet, which will override the ultimate targeting type (toggleable in the server config). The nearest player with an amulet will be targeted by the Wither Storm. 
 
 You can further override the targeting type by specifying a specific player for the Wither Storm to target, overriding the amulet as well. Use `/witherstormmod ultimateTarget set @e[type=witherstormmod:wither_storm,limit=1] <player>` to set it, and `/witherstormmod ultimateTarget clear @e[type=witherstormmod:wither_storm,limit=1]` to clear the override
+
+**Tool Actions**
+
+> Command block damageable: `command_block_damage`
+
+**Config Command**
+
+In 2.2+ and 3.2+, players can use `/witherstormmod config` to modify server config values. This can be extremely useful for modpack/datapack developers who want to modify server config values on the fly for unique, custom mechanics/features (such as the ultimate target type, rotation speed, block cluster pick up interval, etc). These commands can also be used for server administrators who don't want to have to open the config file each time they want to make a tweak.
+
+Example: `/witherstormmod config set rotationSpeed 1.0` (Makes the rotation speed of the Wither Storm much faster, effectively immediately "locking on" to the player)
+
+Some values require reloading the world/game to take effect, and a little pop up message will indicate so.
+
+`/witherstormmod config default <value>` can be used to set a config value back to its default. `/witherstormmod config get <value>` can be used to get a config value's value.
