@@ -10,7 +10,7 @@
 
 > The Wither Storm will unload in spawn chunks if "Smooth World" under "Performance" under "Video Settings" is enabled. Make sure to disable this feature!
 
-> **It is recommended to use [Rubidium](https://www.curseforge.com/minecraft/mc-mods/rubidium) and/or [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus) as an OptiFine replacement**
+> **It is recommended to use [Rubidium](https://www.curseforge.com/minecraft/mc-mods/rubidium) and/or [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus) (for shaders) as an OptiFine replacement**
 
 * **Vivecraft:**
 
