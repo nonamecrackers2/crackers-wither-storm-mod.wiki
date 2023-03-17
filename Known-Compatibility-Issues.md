@@ -1,4 +1,4 @@
-* **Optifine:**
+* **OptiFine:**
 
 > The Wither Storm may disappear with only its tractor beams showing for a moment when transitioning from the distant renderer to the default Minecraft entity rendering system. 
 
@@ -9,6 +9,8 @@
 > Some shaders prevent the tractor beams from appearing properly.
 
 > The Wither Storm will unload in spawn chunks if "Smooth World" under "Performance" under "Video Settings" is enabled. Make sure to disable this feature!
+
+> **It is recommended to use Rubidium and/or Oculus as an OptiFine replacement**
 
 * **Vivecraft:**
 
