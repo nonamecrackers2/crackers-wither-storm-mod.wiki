@@ -6,11 +6,17 @@ The Wither Storm concept isn't owned by us, however the term "Cracker's Wither S
 
 > ru_ru by Loverxzc ([Guide](https://docs.google.com/document/d/1ma2y9RXmylkrGjkfvjh3qs3ksrLODnY2NJfh69rIz48))
 
-> zh_cn by Parallel011
+> zh_cn, zh_hk, zh_tw by Parallel011
 
 > es_ec, es_es, es_mx, es_uy, es_ve, es_ar, and es_cl by pox1016 ([Guide](https://docs.google.com/document/d/1n1587d1MXQQANwqxGfCgfR5yzBleF50p1nGdfB4h9ME/edit?usp=sharing))
 
 > uk_ua by SaiDGaming
+
+> de_de by MoRoN222
+
+> nl_nl by LucasDotje
+
+> pt_br by Luisinhi010
 
 (We cannot guarantee that these translations are 100% accurate)   
 
