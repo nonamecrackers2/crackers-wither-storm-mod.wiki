@@ -1,3 +1,7 @@
+* **Minecraft:**
+
+> Make sure the "Mod Resources" in the resource pack menu is AT THE TOP of the list, to ensure the **crossbow ender pearl texture** works correctly, and so that the **Wither Storm's mass won't unload when dying**.
+
 * **OptiFine:**
 
 > The Wither Storm may disappear with only its tractor beams showing for a moment when transitioning from the distant renderer to the default Minecraft entity rendering system. 
@@ -38,6 +42,6 @@
 
 * **Danny’s Expansion (1.16.5)**
 
-Danny’s Expansion is incompatible and will crash in game.
+> Danny’s Expansion is incompatible and will crash in game.
 
 _**If you experience any other compatibility issues (besides the ones listed here), please make a bug report!**_
