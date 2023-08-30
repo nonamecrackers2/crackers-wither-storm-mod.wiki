@@ -1,4 +1,4 @@
-**Recommended settings/Performance settings:**
+## Recommended settings/Performance settings
 
 * We recommend setting your entity distance to 500% to be able to see the Wither Storm as far as possible.
 
@@ -19,7 +19,7 @@
 * The ear ringing effect from the formidibomb can be disabled in the client config.
 
 
-**Extra Mods**
+## Extra Mods
 
 We highly recommend installing [Shutup Experimental Settings!](https://www.curseforge.com/minecraft/mc-mods/shutup-experimental-settings) as you will get prompts when creating/joining singleplayer worlds saying that it uses experimental features. This is to be ignored.
 
