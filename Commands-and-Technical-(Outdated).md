@@ -1,4 +1,4 @@
-**Note: This page is outdated. If you are using 3.3+ or 4.0+, please refer to here**
+**Note: This page is outdated. If you are using 3.3+ or 4.0+, please refer to [here](https://github.com/nonamecrackers2/crackers-wither-storm-mod/wiki/Commands-and-Technical)**
 
 _Important arguments:_
 > `<phase_number>` A whole number between and including 0-7
