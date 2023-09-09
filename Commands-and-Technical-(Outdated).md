@@ -1,3 +1,5 @@
+### Note: This page is outdated. If you are using 3.3+ or 4.0+, please refer to here
+
 _Important arguments:_
 > `<phase_number>` A whole number between and including 0-7
 > `@e[type=witherstormmod:wither_storm,limit=1]` Entity argument to target the Wither Storm
