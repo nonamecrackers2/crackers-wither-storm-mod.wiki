@@ -36,7 +36,7 @@ I DO NOT OWN any of the sounds/music used in this mod. ALL RIGHTS GO TO THEIR RE
 * Shot gun sound under Attribution 3.0 from https://soundbible.com/1919-Shotgun-Blast.html, made by Jim Rogers.
 * Sniper rifle sound under Public Domain from https://soundbible.com/1788-Sniper-Rifle.html, made by Kibblesbob
 
-Music made by [Antimo & Welles](https://linktr.ee/antimowelles)
+Music made by [Antimo & Welles](https://linktr.ee/antimowelles):
 
 * Wither Storm Theme: https://www.youtube.com/watch?v=WvZ3hwwRSkY
 * Action Suspense: https://www.youtube.com/watch?v=78cRd6sWDCg
