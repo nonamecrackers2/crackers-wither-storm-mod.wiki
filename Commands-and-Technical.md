@@ -1,4 +1,4 @@
-### If you are using older versions of the mod (below 3.3 and 4.0), please refer to [here](https://github.com/nonamecrackers2/crackers-wither-storm-mod/wiki/Commands-and-Technical-(Outdated)) instead
+**If you are using older versions of the mod (below 3.3 and 4.0), please refer to [here](https://github.com/nonamecrackers2/crackers-wither-storm-mod/wiki/Commands-and-Technical-(Outdated)) instead**
 
 _Important arguments:_
 - `<phase_number>` A number between and including 0-7
