@@ -20,6 +20,6 @@
 
 We highly recommend installing [Shutup Experimental Settings!](https://www.curseforge.com/minecraft/mc-mods/shutup-experimental-settings) as you will get prompts when creating/joining singleplayer worlds saying that it uses experimental features. This is to be ignored.
 
-We highly recommend also installing [Rubidium](https://modrinth.com/mod/rubidium) (instead of OptiFine) to help with performance. If you'd like to use shaders, you can install [Oculus](https://modrinth.com/mod/oculus) along with Rubidium.
+We highly recommend also installing [Embeddium](https://modrinth.com/mod/embeddium) (instead of OptiFine) to help with performance. If you'd like to use shaders, you can install [Oculus](https://modrinth.com/mod/oculus) along with Embeddium.
 
 Minecraft isn't designed to support very large entities, and because of the complex mechanics used to make the Wither Storm do what it does, it can cause large amounts of lag. We don't recommend summoning more than one Wither Storm in the same world, or else you may have serious lag issues.
