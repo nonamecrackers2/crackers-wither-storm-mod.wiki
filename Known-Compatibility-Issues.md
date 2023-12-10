@@ -12,7 +12,7 @@ This is a list of all the known major compatibility issues with other mods. Plea
 * Some shaders prevent the tractor beams from appearing properly.
 * The Wither Storm will unload in spawn chunks if "Smooth World" under "Performance" under "Video Settings" is enabled. Make sure to disable this feature!
 * Performance improvements are disabled when shaders are running.
-* **It is recommended to use [Rubidium](https://www.curseforge.com/minecraft/mc-mods/rubidium) and/or [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus) (for shaders) as an OptiFine replacement**
+* **It is recommended to use [Embeddium](https://modrinth.com/mod/embeddium) and [Oculus](https://www.curseforge.com/minecraft/mc-mods/oculus) (for shaders) as an OptiFine replacement**
 
 ### **[OLDER VERSIONS] Vivecraft:**
 
