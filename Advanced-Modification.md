@@ -1,3 +1,5 @@
+# This page is being updated to include new additions from the 4.1/3.4 update
+
 As of 3.3/4.0, Cracker's Wither Storm Mod has added capabilities for users to override certain aspects of the Wither Storm via [resource packs](https://minecraft.fandom.com/wiki/Resource_pack). Things you can do include modifying **tractor beam colors**, the **sky darken effect colors**, and the **night shine color**.
 
 ## Examples
