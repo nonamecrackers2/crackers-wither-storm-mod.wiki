@@ -13,12 +13,13 @@ Huge thanks to the people for these translations!
 * de_de by MoRoN222
 * nl_nl by LucasDotje
 * pt_br by Luisinhi010 and chocotoneg
+* it_it by mattiagre
 
 (We cannot guarantee that these translations are 100% accurate)   
 
 ### Developers
 
-* nonamecrackers2 (mod owner and main developer)
+* nonamecrackers2 (mod owner and developer)
 * Nazaru (developer and artist)
 * McFella (artist)
 
