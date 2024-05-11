@@ -377,7 +377,7 @@ Populate this newly created JSON file with starting and closing curly braces ``{
 		]
 - ``potion_effect`` **[Optional]**: If a potion specified by this value comes into contact with the specified block, it will convert it to its tainted form. Used by potions of decay to convert pumpkins into tainted pumpkins. Example: ``minecraft:wither``.
 
-### Examples:
+### Examples
 
 - [Tainting Example](https://www.mediafire.com/file/fbmxdu6c1bw4x06/CWSM_Config_-_Tainting_Example.zip/file)
 
@@ -428,7 +428,7 @@ Populate this newly created JSON file with starting and closing curly braces ``{
 - ``to``: The id of the converted mob. Example, ``witherstormmod:sickened_bee``
 - ``convert_from_sickness``: If false, this conversion cannot take place from dying to wither sickness.
 
-### Examples:
+### Examples
 
 - [Tainting Example](https://www.mediafire.com/file/fbmxdu6c1bw4x06/CWSM_Config_-_Tainting_Example.zip/file)
 
