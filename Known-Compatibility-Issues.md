@@ -55,4 +55,8 @@ This is a list of all the known major compatibility issues with other mods. Plea
 
 * Oculus causes the Wither Storm's tentacles, heads, etc. to appear white from a distance while it's dying
 
+### The Man From The Fog
+
+* The Man From The Fog mod causes rendering issues making the game unplayable. The current only known fix is to remove The Man From The Fog from your mod list
+
 _**If you experience any other compatibility issues (besides the ones listed here), please make a bug report!**_
