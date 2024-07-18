@@ -59,4 +59,8 @@ This is a list of all the known major compatibility issues with other mods. Plea
 
 * The Man From The Fog mod causes rendering issues making the game unplayable. The current only known fix is to remove The Man From The Fog from your mod list
 
+### Modern Fix (1.20.1)
+
+* Older versions of Modern Fix are known to crash with Cracker's Wither Storm Mod
+
 _**If you experience any other compatibility issues (besides the ones listed here), please make a bug report!**_
