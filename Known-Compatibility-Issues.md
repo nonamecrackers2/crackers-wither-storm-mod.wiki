@@ -22,7 +22,7 @@ This is a list of all the known major compatibility issues with other mods. Plea
 
 * The distant Wither Storm may be rendered on top of the extra terrain rendered by Distant Horizons  
 
-### **Magnesium/Rubidium Extras:**
+### **Magnesium/Rubidium/Embeddium Extras:**
 
 * Max Entity Distance when enabled will cause the Wither Storm to disappear when beyond certain distances  
 
