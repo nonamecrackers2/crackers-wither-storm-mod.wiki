@@ -61,6 +61,6 @@ This is a list of all the known major compatibility issues with other mods. Plea
 
 ### Modern Fix (1.20.1)
 
-* Older versions of Modern Fix are known to crash with Cracker's Wither Storm Mod
+* Older versions of Modern Fix are known to crash with Cracker's Wither Storm Mod. Please use versions at or above 5.18.0
 
 _**If you experience any other compatibility issues (besides the ones listed here), please make a bug report!**_
