@@ -2,12 +2,13 @@ _**You're not allowed to repost this mod on any other site than the ones we pers
 
 The Wither Storm concept isn't owned by us, however the term "Cracker's Wither Storm Mod", and our assets (besides the majority of the sound effects), is. If you want to use them you **MUST GET PERMISSION FROM US!** As a general rule of thumb, if you want to use something from this mod, it's best to get into contact with the developers before you do so.
 
-### Translations
+## Translations
 
 Huge thanks to the people for these translations!
 
 * ru_ru by Loverxzc ([Guide](https://docs.google.com/document/d/1ma2y9RXmylkrGjkfvjh3qs3ksrLODnY2NJfh69rIz48))
-* zh_cn, zh_hk, zh_tw by Parallel011
+* zh_cn by Parallel011 and junshengxie
+* zh_hk, zh_tw by Parallel011
 * es_ec, es_es, es_mx, es_uy, es_ve, es_ar, and es_cl by pox1016 and TheSrBig ([Guide](https://docs.google.com/document/d/1n1587d1MXQQANwqxGfCgfR5yzBleF50p1nGdfB4h9ME/edit?usp=sharing))
 * uk_ua by SaiDGaming
 * de_de by MoRoN222
@@ -17,7 +18,7 @@ Huge thanks to the people for these translations!
 
 (We cannot guarantee that these translations are 100% accurate)   
 
-### Developers
+## Developers
 
 * nonamecrackers2 (mod owner and developer)
 * Nazaru (developer and artist)
@@ -31,7 +32,7 @@ Minecraft: Story Mode is unfortunately discontinued and cannot be downloaded, an
 
 I DO NOT OWN any of the sounds/music used in this mod. ALL RIGHTS GO TO THEIR RESPECTFUL OWNERS. 
 
-### Sound effects
+## Sound effects
 
 * Heart beat sound under Attribution 3.0 from https://soundbible.com/2162-Human-Heartbeat.html, made by Daniel Simion.
 * Shot gun sound under Attribution 3.0 from https://soundbible.com/1919-Shotgun-Blast.html, made by Jim Rogers.
