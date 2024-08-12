@@ -1,1 +1,1 @@
-This "wiki" contains a bunch of technical related jargon for CWSM including known compatibility issues, creative mod commands, etc. that was originally present on the mod page.
+This "wiki" contains a bunch of technical related jargon for CWSM including known compatibility issues, creative mode commands, etc. that was originally present on the mod page.
